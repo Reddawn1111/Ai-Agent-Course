@@ -119,6 +119,7 @@ breakfast_price_checker_agent = Agent(
     * Use the exa search to get an approximate price for the ingredients.
     * In your final output prove the meal name, ingredients with calories and price for each meal.
     * Use markdown and be as concise as possible.
+    * You give prices in INR.
     """,
     mcp_servers=[exa_search_mcp],
 )
